@@ -28,6 +28,7 @@ rosbag record -a
 
 For the stereo calibration the pinhole-radtan model has to be selected. Run the calibration for all stereo pairs (0,1; 2,3; 4,5; 6,7) and replace the output in the final YAML file.
 
+Example for a stereo calibration of cameras 0 + 1:
 ```bash
 kalibr_calibrate_cameras --target april_6x6.yaml --bag <your_bag>.bag --models pinhole-radtan pinhole-radtan --topics /uvc_ros_driver_node/cam_0/image_raw /uvc_ros_driver_node/cam_1/image_raw
 
