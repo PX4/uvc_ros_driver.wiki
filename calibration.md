@@ -35,5 +35,5 @@ kalibr_calibrate_cameras --target april_6x6.yaml --bag <your_bag>.bag --models p
 
 ### Upload Calibration File
 
-Rename the created file camchain<date_of_rosbag>.yaml to calibration.yaml 
+Rename the created file camchain-20xx-xx-xx-xx-xx-xx.yaml to calibration.yaml 
 Move calibration.yaml onto the MassStorageDevice.
