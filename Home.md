@@ -5,7 +5,7 @@ uvc ros driver is a ROS package that publishes video streams from USB video devi
 
 To run the software, run this command:
 ```sh
-roslaunch uvc_ros_driver uvc_ros_driver.launch setCalibration:=false cameraConfigFile:=/media/pixhawk/CALIBRATION/calibration.yaml depthMap:=0 numberOfCameras:=2
+roslaunch uvc_ros_driver uvc_ros_driver.launch setCalibration:=0 depthMap:=0 numberOfCameras:=2
 ```
 
 ## Authors
