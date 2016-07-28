@@ -30,3 +30,5 @@ roslaunch uvc_ros_driver uvc_ros_driver.launch setCalibration:=1 depthMap:=1 num
 * Lorenz Meier ([email](lorenz.meier@inf.ethz.ch))
 * Nicolas de Palézieux ([email](depnicol@ethz.ch))
 * Christoph Tobler ([email](toblech@ethz.ch))
+* Simone Guscetti ([email](simonegu@ethz.ch))
+
