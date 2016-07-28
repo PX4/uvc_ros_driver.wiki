@@ -1,5 +1,5 @@
 # Prerequisites
-Install these software modules beforehand: ROS indigo, ait_ros_messages ROS package, libusb and libuvc.
+Install these four software modules beforehand: ROS indigo, ait_ros_messages ROS package, libusb and libuvc.
 
 * [ROS indigo](http://wiki.ros.org/indigo/Installation/Ubuntu)
 * [ait_ros_messages](https://github.com/ethz-ait/ait_ros_messages)
