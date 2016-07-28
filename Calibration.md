@@ -31,11 +31,15 @@ For the stereo calibration the pinhole-radtan model has to be selected. Run the 
 Example for a stereo calibration of cameras 0 + 1:
 ```bash
 kalibr_calibrate_cameras --target april_6x6.yaml --bag <your_bag>.bag --models pinhole-radtan pinhole-radtan --topics /uvc_ros_driver_node/cam_0/image_raw /uvc_ros_driver_node/cam_1/image_raw
-
 ```
 
 ### Upload Calibration File
 
 Rename the created file camchain-20xx-xx-xx-xx-xx-xx.yaml to calibration.yaml 
-
-Move calibration.yaml onto the MassStorageDevice.
+```bash
+mv camchain-20xx-xx-xx-xx-xx-xx.yaml calibration.yaml 
+```
+Copy calibration.yaml onto the MassStorageDevice.
+```bash
+sudo cp calibration.yaml /media/camera/
+```
