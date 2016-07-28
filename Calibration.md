@@ -4,11 +4,13 @@ For the calibration of the camera rig [Kalibr](https://github.com/ethz-asl/kalib
 ## Running the calibration
 
 ### Recording a rosbag
-First you have to run the uvc ros driver to publish the raw images.
+run the uvc ros driver to publish the raw images.
 
 ```bash
 roslaunch uvc_ros_driver uvc_ros_driver.launch setCalibration:=0 depthMap:=0 numberOfCameras:=2
 ```
+
+You can throttle the framerate by setting the calibrationMode parameter.
 
 To see the images during calibration you can use rqt and display the image topics.
 
