@@ -13,8 +13,9 @@ To run the ros node, run this command:
 ```sh
 roslaunch uvc_ros_driver uvc_ros_driver.launch
 ```
+## Introduction
 
-Parameter list:
+There are a few parameters available:
 
 * numberOfCameras: set the number of connected cameras [2,4,6,8]
 * setCalibration: enable lens distortion/rectification output [0,1]
