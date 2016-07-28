@@ -8,11 +8,11 @@ To run the software, run this command:
 roslaunch uvc_ros_driver uvc_ros_driver.launch
 ```
 
-Parameter List:
+Parameter list:
 
-* numberOfCameras 
-* setCalibration
-* depthMap
+* numberOfCameras: set the number of connected cameras [2,4,6,8]
+* setCalibration: enable lens distortion/rectification output [0,1]
+* depthMap: enable depthMap output in odd camera streams [0,1]
 
 ## Authors
 * Dominik Honegger ([email](dominik.honegger@inf.ethz.ch))
