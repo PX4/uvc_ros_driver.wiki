@@ -9,7 +9,9 @@ uvc ros driver is a ROS package that publishes video streams from USB video devi
 
 All the interfaces use standard built in drivers. The video interface is used to stream out video data, the communication interface to set and get parameters of the cameras and the mass storage device holds the calibration data of the cameras.
 
-To run the ros node, run this command:
+To **install** the ros node, please see the [installation instructions](https://github.com/PX4/uvc_ros_driver/wiki/installation)
+
+To **run** the ros node, run this command:
 ```sh
 roslaunch uvc_ros_driver uvc_ros_driver.launch
 ```
