@@ -22,6 +22,7 @@ There are a few parameters available:
 * numberOfCameras: set the number of connected cameras [2,4,6,8]
 * setCalibration: enable lens distortion/rectification output [0,1]
 * depthMap: enable depthMap output in odd camera streams [0,1]
+* calibrationMode: throttles the framerate for calibration rosbag record [0,1]
 
 To run the node with 4 cameras attached, calibration loaded and depthmap output enabled run this command:
 ```sh
