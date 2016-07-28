@@ -1,7 +1,13 @@
-![rig](https://raw.github.com/wiki/PX4/uvc_ros_driver/images/omni_rig.jpeg)
+<img src="https://raw.github.com/wiki/PX4/uvc_ros_driver/images/omni_rig.jpeg" width="400" height="400" />
 
 ## Introduction
-uvc ros driver is a ROS package that publishes video streams from USB video devices. It is made for devices that send multiple grayscale images as well as IMU data encoded in a color image stream.
+uvc ros driver is a ROS package that publishes video streams from USB video devices. It is made for devices that send multiple grayscale images as well as IMU data encoded in a color image stream. The current hardware is a composite usb device with the following interfaces:
+
+1. USB Video Device
+2. Serial Interface
+3. Mass Storage Device
+
+The video interface is used to stream out video data, the serial interface to set and get parameters of the cameras and the mass storage device hold the calibration data of the cameras.
 
 To run the software, run this command:
 ```sh
@@ -13,6 +19,11 @@ Parameter list:
 * numberOfCameras: set the number of connected cameras [2,4,6,8]
 * setCalibration: enable lens distortion/rectification output [0,1]
 * depthMap: enable depthMap output in odd camera streams [0,1]
+
+To run the software with 4 cameras with calibration loaded and depthmap output run this command:
+```sh
+roslaunch uvc_ros_driver uvc_ros_driver.launch setCalibration:=1 depthMap:=1 numberOfCameras:=4
+```
 
 ## Authors
 * Dominik Honegger ([email](dominik.honegger@inf.ethz.ch))
