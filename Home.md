@@ -7,9 +7,9 @@ uvc ros driver is a ROS package that publishes video streams from USB video devi
 2. Serial Interface
 3. Mass Storage Device
 
-The video interface is used to stream out video data, the serial interface to set and get parameters of the cameras and the mass storage device hold the calibration data of the cameras.
+All the interfaces use standard built in drivers. The video interface is used to stream out video data, the serial interface to set and get parameters of the cameras and the mass storage device holds the calibration data of the cameras.
 
-To run the software, run this command:
+To run the ros node, run this command:
 ```sh
 roslaunch uvc_ros_driver uvc_ros_driver.launch
 ```
@@ -20,7 +20,7 @@ Parameter list:
 * setCalibration: enable lens distortion/rectification output [0,1]
 * depthMap: enable depthMap output in odd camera streams [0,1]
 
-To run the software with 4 cameras with calibration loaded and depthmap output run this command:
+To run the node with 4 cameras attached, calibration loaded and depthmap output enabled run this command:
 ```sh
 roslaunch uvc_ros_driver uvc_ros_driver.launch setCalibration:=1 depthMap:=1 numberOfCameras:=4
 ```
