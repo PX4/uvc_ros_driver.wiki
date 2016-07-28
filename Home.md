@@ -13,7 +13,7 @@ To run the ros node, run this command:
 ```sh
 roslaunch uvc_ros_driver uvc_ros_driver.launch
 ```
-## Introduction
+## Parameters
 
 There are a few parameters available:
 
