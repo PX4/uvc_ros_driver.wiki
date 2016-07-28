@@ -1,11 +1,11 @@
-<img src="https://raw.github.com/wiki/PX4/uvc_ros_driver/images/omni_rig.jpeg" width="400" height="400" />
+<img src="https://raw.github.com/wiki/PX4/uvc_ros_driver/images/omni_rig.jpeg" width="400" height="300" />
 
 ## Introduction
 uvc ros driver is a ROS package that publishes video streams from USB video devices. It is made for devices that send multiple grayscale images as well as IMU data encoded in a color image stream. The current hardware is a composite usb device with the following interfaces:
 
-1. USB Video Device
-2. Serial Interface
-3. Mass Storage Device
+1. [USB Video Device](https://en.wikipedia.org/wiki/USB_video_device_class)
+2. [Serial Interface](https://en.wikipedia.org/wiki/USB_communications_device_class)
+3. [Mass Storage Device](https://en.wikipedia.org/wiki/USB_mass_storage_device_class)
 
 All the interfaces use standard built in drivers. The video interface is used to stream out video data, the serial interface to set and get parameters of the cameras and the mass storage device holds the calibration data of the cameras.
 
