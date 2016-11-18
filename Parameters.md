@@ -50,7 +50,7 @@ setParam("CAMERA_ENABLE", 0.0f);
 | CAMERA_ENABLE| enable camera pairs and stereo output | 0x000 - 01FF |
 | | BITs 0-4 enable raw output | 0x001 = cam0/cam1 raw |
 | | BITs 5-9 enable stereo output |  0x101 = cam0/cam1 raw + stereo0/1 |
-| |  |  0x103 = cam0/cam1 + cam2/3 raw  + stereo0/1 |
+| |  |  0x103 = cam0/cam1 raw + cam2/cam3 raw  + stereo0/1 |
 | CALIB_GAIN| Fixed point implementation gain| 0-7000|
 | SETCALIB| Write calibration parameters in FPGA registers| 0 / 1|
 | RESETMT9V034| Reset MT9V034 image sensors| 0 / 1|
