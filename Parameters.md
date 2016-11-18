@@ -25,10 +25,10 @@ setParam("CAMERA_ENABLE", 0.0f);
 | PARAM_H31_CAMx| homography matrix|  |
 | PARAM_H32_CAMx| homography matrix|  |
 | PARAM_H33_CAMx| homography matrix|  |
-| STEREO_P1_CAMx| SGM penalty | 0-255 |
-| STEREO_P2_CAMx| SGM penalty | 0-255 |
-| STEREO_TH_CAMx| Stereo threshold | 0-255 |
-| STEREO_LR_CAMx| Stereo LR-check | 0-31|
+| STEREO_P1_CAMx| SGM penalty1 | [0 255] |
+| STEREO_P2_CAMx| SGM penalty2 | [0 255] |
+| STEREO_TH_CAMx| Stereo threshold, values below threshold are valid | [0 255] |
+| STEREO_LR_CAMx| Stereo LR-check allowed pixel difference| [0 31]|
 | STEREO_FP_CAMx| Stereo flip enable L-R | 0 / 1|
 | STEREO_OF_CAMx| Stereo disparity offset | 0-127|
 | STEREO_CE_CAMx| Stereo cost table output enable| 0 / 1|
