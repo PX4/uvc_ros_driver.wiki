@@ -6,7 +6,7 @@ To set parameter CAMERA_ENABLE to 00 you can use:
 setParam("CAMERA_ENABLE", 0.0f);
 ```
 
-| Parameter Name        | Description| Value Range|
+| Parameter Name        | Description|Range|
 | ------------- |:-------------:| -----:|
 | PARAM_CCX_CAMx| principal point x direction | |
 | PARAM_CCY_CAMx| principal point y direction | |
