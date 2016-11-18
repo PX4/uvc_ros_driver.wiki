@@ -19,7 +19,7 @@ roslaunch uvc_ros_driver uvc_ros_driver.launch
 
 There are a few parameters available:
 
-Please see the [paramter table](https://github.com/PX4/uvc_ros_driver/wiki/installation) for the full set.
+Please see the [parameter table](https://github.com/PX4/uvc_ros_driver/wiki/installation) for the full set.
 
 * numberOfCameras: set the number of connected cameras [2,4,6,8,10]
 * calibrationMode: throttles the framerate for calibration rosbag record [0,1]
