@@ -48,7 +48,7 @@ setParam("CAMERA_ENABLE", 0.0f);
 | CAMERA_LP_G| Low pass mode of AGC changes| 0-3|
 | CAMERA_SKP_G| Frames to skip before AGC changes| 0-3|
 | CAMERA_ENABLE| enable camera pairs and stereo output | 0x01 - 01FF |
-| | BITs 0-4 enable raw output,   BITs 5-9 enable stereo output | 0x001 = cam0/cam1 raw only , 0x101 = cam0/cam1 raw + stereo |
+| | BITs 0-4 enable raw output, BITs 5-9 enable stereo output | 0x001 = cam0/cam1 raw only , 0x101 = cam0/cam1 raw + stereo |
 | CALIB_GAIN| Fixed point implementation gain| 0-7000|
 | SETCALIB| Write calibration parameters in FPGA registers| 0 / 1|
 | RESETMT9V034| Reset MT9V034 image sensors| 0 / 1|
