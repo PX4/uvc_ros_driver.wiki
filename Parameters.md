@@ -1,6 +1,6 @@
 There is a variety of parameters available to control the multi camera system, please see the table below. The [mavlink parameter](http://qgroundcontrol.org/mavlink/parameter_protocol) protocol is used.
 
-To set for e.g. parameter <CAMERA_ENABLE> you can use:
+To set for e.g. parameter _CAMERA_ENABLE_ you can use:
 
 ```bash
 setParam("CAMERA_ENABLE", 0.0f);
