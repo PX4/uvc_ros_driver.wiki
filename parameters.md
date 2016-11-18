@@ -7,7 +7,7 @@ setParam("CAMERA_ENABLE", 0.0f);
 ```
 
 | Parameter Name        | Description|Range|
-| ------------- |:-------------|: -----:|
+| ------------- |:-------------|:-----:|
 | PARAM_CCX_CAMx| principal point x direction | |
 | PARAM_CCY_CAMx| principal point y direction | |
 | PARAM_FCX_CAMx| focal length x direction |  |
