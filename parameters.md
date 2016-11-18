@@ -8,7 +8,6 @@ setParam("CAMERA_ENABLE", 0.0f);
 
 | Parameter Name        | Description| Value Range|
 | ------------- |:-------------:| -----:|
-| CAMERA_ENABLE      | enables camera pairs and stereo output | 0x01 - 01FF |
 | PARAM_CCX_CAMx| principal point x direction | |
 | PARAM_CCY_CAMx| principal point y direction | |
 | PARAM_FCX_CAMx| focal length x direction |  |
@@ -26,7 +25,6 @@ setParam("CAMERA_ENABLE", 0.0f);
 | PARAM_H31_CAMx| homography matrix|  |
 | PARAM_H32_CAMx| homography matrix|  |
 | PARAM_H33_CAMx| homography matrix|  |
-
 | STEREO_P1_CAMx| SGM penalty | 0-255 |
 | STEREO_P2_CAMx| SGM penalty | 0-255 |
 | STEREO_TH_CAMx| Stereo threshold | 0-255 |
@@ -35,24 +33,23 @@ setParam("CAMERA_ENABLE", 0.0f);
 | STEREO_OF_CAMx| Stereo disparity offset | 0-127|
 | STEREO_CE_CAMx| Stereo cost table output enable| 0 / 1|
 | STEREO_MP_01| Stereo multi pass enable| 0 / 1|
-
-| CAMERA_H_FLIP,
-| CAMERA_H_EQUAL,
-| CAMERA_AUTOEXP,
-| CAMERA_EXP,
-| CAMERA_MIN_E,
-| CAMERA_MAX_E,
-| CAMERA_DES_EG,
-| CAMERA_LP_E,
-| CAMERA_SKP_E,
-| CAMERA_AUTOG,
-| CAMERA_GAIN,
-| CAMERA_MAX_G,
-| CAMERA_LP_G,
-| CAMERA_SKP_G,
-| CAMERA_ENABLE,
+| CAMERA_H_FLIP| Swap camera configuration| 0 / 1|
+| CAMERA_H_EQUAL| Set equal camera configuration| 0 / 1|
+| CAMERA_AUTOEXP| Enable auto exposure AEC function| 0 / 1|
+| CAMERA_EXP| Exposure time when AEC disabled| 0-480|
+| CAMERA_MIN_E| Minimum exposure time when AEC enabled| 0-480|
+| CAMERA_MAX_E| Maximum exposure time when AEC enabled| 0-480|
+| CAMERA_DES_EG| Desired brightness value when AEC enabled| 0-64|
+| CAMERA_LP_E| Low pass mode of AEC changes| 0-3|
+| CAMERA_SKP_E| Frames to skip before AEC changes| 0-3|
+| CAMERA_AUTOG| Enable auto gain AGC function| 0 / 1|
+| CAMERA_GAIN| Gain when AGC disabled| 16-64|
+| CAMERA_MAX_G| Maximum gain value when AGC enabled| 16-64|
+| CAMERA_LP_G| Low pass mode of AGC changes| 0-3|
+| CAMERA_SKP_G| Frames to skip before AGC changes| 0-3|
+| CAMERA_ENABLE| enables camera pairs and stereo output | 0x01 - 01FF |
+| | BITs 0-4 enable raw output, BIT 5-9 enable stereo output | 0x01 = camera0+ camera1 raw only , 0x101 = camera0+ camera1 raw + stereo |
 | CALIB_GAIN,
-
 | SETCALIB,
 | RESETMT9V034,
 | RESETICM20608,
