@@ -7,7 +7,7 @@ For the calibration of the camera rig [Kalibr](https://github.com/ethz-asl/kalib
 run the uvc ros driver to publish the raw images.
 
 ```bash
-roslaunch uvc_ros_driver uvc_ros_driver.launch setCalibration:=0 depthMap:=0 numberOfCameras:=2
+roslaunch uvc_ros_driver uvc_ros_driver.launch numberOfCameras:=2
 ```
 
 You can throttle the framerate by setting the calibrationMode parameter.
@@ -32,7 +32,7 @@ For the stereo calibration the pinhole-radtan model has to be selected. Run the 
 
 Example for a stereo calibration of cameras 0 + 1:
 ```bash
-kalibr_calibrate_cameras --target april_6x6.yaml --bag <your_bag>.bag --models pinhole-radtan pinhole-radtan --topics /uvc_ros_driver_node/cam_0/image_raw /uvc_ros_driver_node/cam_1/image_raw
+kalibr_calibrate_cameras --target april_6x6.yaml --bag <your_bag>.bag --models pinhole-radtan pinhole-radtan --topics /uvc_camera/cam_0/image_raw /uvc_camera/cam_1/image_raw
 ```
 
 ### Upload Calibration File
