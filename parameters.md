@@ -47,14 +47,14 @@ setParam("CAMERA_ENABLE", 0.0f);
 | CAMERA_MAX_G| Maximum gain value when AGC enabled| 16-64|
 | CAMERA_LP_G| Low pass mode of AGC changes| 0-3|
 | CAMERA_SKP_G| Frames to skip before AGC changes| 0-3|
-| CAMERA_ENABLE| enables camera pairs and stereo output | 0x01 - 01FF |
-| | BITs 0-4 enable raw output, BIT 5-9 enable stereo output | 0x01 = camera0+ camera1 raw only , 0x101 = camera0+ camera1 raw + stereo |
-| CALIB_GAIN,
-| SETCALIB,
-| RESETMT9V034,
-| RESETICM20608,
-| IMU_ENABLE,
-| GYRO_RANGE,
-| GYRO_LP,
-| ACCEL_RANGE,
-| ACCEL_LP,
+| CAMERA_ENABLE| enable camera pairs and stereo output | 0x01 - 01FF |
+| | BITs 0-4 enable raw output, BITs 5-9 enable stereo output | 0x01 = camera0+ camera1 raw only , 0x101 = camera0+ camera1 raw + stereo |
+| CALIB_GAIN| Fixed point implementation gain| 0-7000|
+| SETCALIB| Write calibration parameters in FPGA registers| 0 / 1|
+| RESETMT9V034| Reset MT9V034 image sensors| 0 / 1|
+| RESETICM20608| Reset ICM20608 imu sensors| 0 / 1|
+| IMU_ENABLE| enable imus| 0-2|
+| GYRO_RANGE| set gyro range +/- 250/500/1000/2000 dps | |
+| GYRO_LP| set gyro lowpass | |
+| ACCEL_RANGE| set accelerometer range +/- 2/4/8/16 g | |
+| ACCEL_LP| set accelerometer lowpass | |
