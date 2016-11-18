@@ -9,7 +9,6 @@ setParam("CAMERA_ENABLE", 0.0f);
 | Parameter Name        | Description| Value Range|
 | ------------- |:-------------:| -----:|
 | CAMERA_ENABLE      | enables camera pairs and stereo output | 0x01 - 01FF |
-
 | PARAM_CCX_CAMx| principal point x direction | |
 | PARAM_CCY_CAMx| principal point y direction | |
 | PARAM_FCX_CAMx| focal length x direction |  |
