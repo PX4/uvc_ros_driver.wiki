@@ -8,12 +8,12 @@ setParam("CAMERA_ENABLE", 0.0f);
 
 | Parameter Name        | Description|Range|
 | ------------- |:----------------------|:--------|
-| PARAM_CCX_CAMx| principal point x direction | 0-751|
-| PARAM_CCY_CAMx| principal point y direction |  0-479|
-| PARAM_FCX_CAMx| focal length x direction | 0-2000 |
-| PARAM_FCY_CAMx| focal length y direction | 0-2000 |
-| PARAM_KC1_CAMx| radial distortion param 1 | 0-1 |
-| PARAM_KC2_CAMx| radial distortion param 2 | 0-1 |
+| PARAM_CCX_CAMx| principal point x direction | -2000-2000|
+| PARAM_CCY_CAMx| principal point y direction |  -2000-2000|
+| PARAM_FCX_CAMx| focal length x direction | -2000-2000 |
+| PARAM_FCY_CAMx| focal length y direction | -2000-2000 |
+| PARAM_KC1_CAMx| radial distortion param 1 | -2+2 |
+| PARAM_KC2_CAMx| radial distortion param 2 | -2+2 |
 | PARAM_P1_CAMx| tangential distortion param 1 | 0-1 |
 | PARAM_P2_CAMx| tangential distortion param 2 | 0-1 |
 | PARAM_H11_CAMx| homography matrix|  |
