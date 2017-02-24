@@ -31,8 +31,8 @@ setParam("CAMERA_ENABLE", 0.0f);
 | STEREO_LR_CAMx| Stereo LR-check allowed pixel difference| [0 31]|
 | STEREO_FP_CAMx| Stereo flip enable L-R | 0 / 1|
 | STEREO_OF_CAMx| Stereo disparity offset | 0-127|
-| STEREO_CE_CAMx| Stereo cost table output enable| 0 / 1|
-| STEREO_RE_CAMx| Stereo corrected right camera enable| 0 / 1|
+| STEREO_CE_CAMx| Stereo cost table output enable in rect camera stream| 0 / 1|
+| STEREO_RE_CAMx| Stereo corrected right camera output enable in depth image stream| 0 / 1|
 | STEREO_BAYER_D| Disable bayer pattern removing filter in stereo module| 0 / 1|
 | STEREO_MP_01| Stereo multi pass enable| 0 / 1|
 | CAMERA_H_FLIP| Swap camera configuration| 0 / 1|
