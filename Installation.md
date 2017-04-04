@@ -63,4 +63,4 @@ Log out of Ubuntu and Log back in. Unplug the device and plug it back in to load
 roslaunch uvc_ros_driver uvc_ros_driver.launch
 ```
 
-The camera images and IMU messages will be published on the topic `/uvc_camera/cam_x/image_raw` and `/cam_x_imu`
+The camera images and IMU messages will be published on the topic `/uvc_camera/cam_x/image_raw` and `/uvc_camera/cam_x/imu`
