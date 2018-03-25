@@ -2,11 +2,6 @@
 Install these four software modules beforehand: ROS indigo, ait_ros_messages ROS package, libusb and libuvc.
 
 * [ROS indigo](http://wiki.ros.org/indigo/Installation/Ubuntu)
-* [ait_ros_messages](https://github.com/ethz-ait/ait_ros_messages)
-```bash
-cd ~/catkin_ws/src
-git clone https://github.com/ethz-ait/ait_ros_messages
-```
 
 * [libusb](http://libusb.info/)
 ```bash
