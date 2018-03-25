@@ -34,7 +34,6 @@ setParam("CAMERA_ENABLE", 0.0f);
 | STEREO_CE_CAMx| Stereo cost table output enable in rect camera stream| 0 / 1|
 | STEREO_RE_CAMx| Stereo corrected right camera output enable in depth image stream| 0 / 1|
 | STEREO_BAYER_D| Disable bayer pattern removing filter in stereo module| 0 / 1|
-| STEREO_MP_01| Stereo multi pass enable| 0 / 1|
 | CAMERA_H_FLIP| Swap camera configuration| 0 / 1|
 | CAMERA_H_EQUAL| Set equal camera configuration| 0 / 1|
 | CAMERA_AUTOEXP| Enable auto exposure AEC function| 0 / 1|
@@ -57,6 +56,9 @@ setParam("CAMERA_ENABLE", 0.0f);
 | SETCALIB| Write calibration parameters in FPGA registers| 0 / 1|
 | RESETMT9V034| Reset MT9V034 image sensors| 0 / 1|
 | RESETICM20608| Reset ICM20608 imu sensors| 0 / 1|
+| P_MODE| enable primary cam pair mode| 0 / 1|
+| CAMERA_TILE| enable outside mode (for bright upper camera images)| 0 / 1|
+| ADIS_IMU| enable ADIS IMU read out if attached| 0 / 1|
 | IMU_ENABLE| enable imus, 0= no imu read, 1= one imu, 2= two imu's| 0-2|
 | GYRO_RANGE| set gyro range +/- 250/500/1000/2000 dps | 0x00, 0x08, 0x10, 0x18|
 | GYRO_LP| set gyro lowpass | |
