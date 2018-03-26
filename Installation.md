@@ -19,7 +19,7 @@ make && sudo make install
 ```
 
 # Installation
-Clone this repository in your catkin workspace. Please use the dynamic_reconfigure branch for latest features.
+Clone this repository in your catkin workspace. Please use the **dynamic-reconfigure** branch for latest features.
 ```bash
 cd ~/catkin_ws/src
 git clone https://github.com/PX4/uvc_ros_driver
