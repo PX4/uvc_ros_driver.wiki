@@ -20,8 +20,6 @@ setParam("CAMERA_ENABLE", 0.0f);
 | | equi: radial distortion param 3 | [-16 +16] | 
 | PARAM_KC4_CAMx| radtan: tangential distortion param 2 | [-2 +2] |
 | | equi: radial distortion param 4 | [-16 +16] |
-| IM_H_FLIP_CAMx| horizontal cam input flip| [0/1] |
-| IM_V_FLIP_CAMx| vertical cam input flip| [0/1] |
 | PARAM_H11_CAMx| homography matrix|  |
 | PARAM_H12_CAMx| homography matrix|  |
 | PARAM_H13_CAMx| homography matrix|  |
@@ -31,14 +29,16 @@ setParam("CAMERA_ENABLE", 0.0f);
 | PARAM_H31_CAMx| homography matrix|  |
 | PARAM_H32_CAMx| homography matrix|  |
 | PARAM_H33_CAMx| homography matrix|  |
-| STEREO_P1_CAMx| SGM penalty1 | [0 255] |
-| STEREO_P2_CAMx| SGM penalty2 | [0 255] |
+| IM_H_FLIP_CAMx| horizontal cam input flip| 0 / 1|
+| IM_V_FLIP_CAMx| vertical cam input flip| 0 / 1|
+| STEREO_FP_CAMx| Stereo flip enable L-R | 0 / 1|
+| STEREO_RE_CAMx| Stereo corrected right camera output enable in depth image stream| 0 / 1|
+| STEREO_CE_CAMx| Stereo cost table output enable in rect camera stream| 0 / 1|
 | STEREO_TH_CAMx| Stereo threshold, values below threshold are valid | [0 255] |
 | STEREO_LR_CAMx| Stereo LR-check allowed pixel difference| [0 31]|
-| STEREO_FP_CAMx| Stereo flip enable L-R | 0 / 1|
 | STEREO_OF_CAMx| Stereo disparity offset | 0-127|
-| STEREO_CE_CAMx| Stereo cost table output enable in rect camera stream| 0 / 1|
-| STEREO_RE_CAMx| Stereo corrected right camera output enable in depth image stream| 0 / 1|
+| STEREO_P1_CAMx| SGM penalty1 | [0 255] |
+| STEREO_P2_CAMx| SGM penalty2 | [0 255] |
 | STEREO_BAYER_D| Disable bayer pattern removing filter in stereo module| 0 / 1|
 | CAMERA_AUTOEXP| Enable auto exposure AEC function| 0 / 1|
 | CAMERA_EXP| Exposure time when AEC disabled| 0-480|
@@ -61,7 +61,7 @@ setParam("CAMERA_ENABLE", 0.0f);
 | RESETMT9V034| Reset MT9V034 image sensors| 0 / 1|
 | RESETICM20608| Reset ICM20608 imu sensors| 0 / 1|
 | P_MODE| enable primary cam pair mode| 0 / 1|
-| CAMERA_TILE| enable outside mode (for bright upper camera images)| 0 / 1|
+| CAMERA_TILE| enable lower tile exposure mode (for bright upper camera images - i.e. outside)| 0 / 1|
 | ADIS_IMU| enable ADIS IMU read out if attached| 0 / 1|
 | IMU_ENABLE| enable imus, 0= no imu read, 1= one imu, 2= two imu's| 0-2|
 | GYRO_RANGE| set gyro range +/- 250/500/1000/2000 dps | 0x00, 0x08, 0x10, 0x18|
