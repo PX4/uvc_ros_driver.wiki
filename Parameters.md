@@ -20,6 +20,8 @@ setParam("CAMERA_ENABLE", 0.0f);
 | | equi: radial distortion param 3 | [-16 +16] | 
 | PARAM_KC4_CAMx| radtan: tangential distortion param 2 | [-2 +2] |
 | | equi: radial distortion param 4 | [-16 +16] |
+| IM_H_FLIP_CAMx| horizontal cam input flip| [0/1] |
+| IM_V_FLIP_CAMx| vertical cam input flip| [0/1] |
 | PARAM_H11_CAMx| homography matrix|  |
 | PARAM_H12_CAMx| homography matrix|  |
 | PARAM_H13_CAMx| homography matrix|  |
@@ -38,8 +40,6 @@ setParam("CAMERA_ENABLE", 0.0f);
 | STEREO_CE_CAMx| Stereo cost table output enable in rect camera stream| 0 / 1|
 | STEREO_RE_CAMx| Stereo corrected right camera output enable in depth image stream| 0 / 1|
 | STEREO_BAYER_D| Disable bayer pattern removing filter in stereo module| 0 / 1|
-| CAMERA_H_FLIP| Swap camera configuration| 0 / 1|
-| CAMERA_H_EQUAL| Set equal camera configuration| 0 / 1|
 | CAMERA_AUTOEXP| Enable auto exposure AEC function| 0 / 1|
 | CAMERA_EXP| Exposure time when AEC disabled| 0-480|
 | CAMERA_MIN_E| Minimum exposure time when AEC enabled| 0-480|
