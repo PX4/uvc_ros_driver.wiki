@@ -19,7 +19,7 @@ setParam("CAMERA_ENABLE", 0.0f);
 | | radtan: radial param 2 | [-2 +2] |
 | | equi: radial param 2 | [-x +x] |
 | PARAM_KC3_CAMx| distortion param 1 | |
-| | radtan: tangential param 1 | [-2 +2] |
+| | radtan: tangential distortio param 1 | [-2 +2] |
 | | equi: radial distortion param 3 | [-x +x] | 
 | PARAM_KC4_CAMx| distortion param 4 | |
 | | radtan: tangential param 2 | [-2 +2] |
