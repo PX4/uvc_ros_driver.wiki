@@ -29,8 +29,8 @@ setParam("CAMERA_ENABLE", 0.0f);
 | PARAM_H31_CAMx| homography matrix|  |
 | PARAM_H32_CAMx| homography matrix|  |
 | PARAM_H33_CAMx| homography matrix|  |
-| IM_H_FLIP_CAMx| horizontal cam input flip| 0 / 1|
-| IM_V_FLIP_CAMx| vertical cam input flip| 0 / 1|
+| IM_H_FLIP_CAMx| horizontal camera input flip| 0 / 1|
+| IM_V_FLIP_CAMx| vertical camera input flip| 0 / 1|
 | STEREO_FP_CAMx| Stereo flip enable L-R | 0 / 1|
 | STEREO_RE_CAMx| Stereo corrected right camera output enable in depth image stream| 0 / 1|
 | STEREO_CE_CAMx| Stereo cost table output enable in rect camera stream| 0 / 1|
