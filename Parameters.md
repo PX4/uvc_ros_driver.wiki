@@ -12,18 +12,14 @@ setParam("CAMERA_ENABLE", 0.0f);
 | PARAM_CCY_CAMx| principal point y direction | [-2000 +2000]|
 | PARAM_FCX_CAMx| focal length x direction | [-2000 +2000]|
 | PARAM_FCY_CAMx| focal length y direction | [-2000 +2000]|
-| PARAM_KC1_CAMx| distortion param 1 | |
-| | radtan: radial param 1 | [-2 +2] |
-| | equi: radial param 1 | [-x +x] | 
-| PARAM_KC2_CAMx| distortion param 2 | |
-| | radtan: radial param 2 | [-2 +2] |
-| | equi: radial param 2 | [-x +x] |
-| PARAM_KC3_CAMx| distortion param 1 | |
-| | radtan: tangential distortio param 1 | [-2 +2] |
+| PARAM_KC1_CAMx| radtan: radial distortion param 1 | [-2 +2] |
+| | equi: radial distortion param 1 | [-x +x] | 
+| PARAM_KC2_CAMx| radtan: radial distortion param 2 | [-2 +2] |
+| | equi: radial distortion param 2 | [-x +x] |
+| PARAM_KC3_CAMx| radtan: tangential distortion param 1 | [-2 +2] |
 | | equi: radial distortion param 3 | [-x +x] | 
-| PARAM_KC4_CAMx| distortion param 4 | |
-| | radtan: tangential param 2 | [-2 +2] |
-| | equi: radial param 4 | [-x +x] |
+| PARAM_KC4_CAMx| radtan: tangential distortion param 2 | [-2 +2] |
+| | equi: radial distortion param 4 | [-x +x] |
 | PARAM_H11_CAMx| homography matrix|  |
 | PARAM_H12_CAMx| homography matrix|  |
 | PARAM_H13_CAMx| homography matrix|  |
