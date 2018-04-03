@@ -63,7 +63,7 @@ setParam("CAMERA_ENABLE", 0.0f);
 | P_MODE| enable primary cam pair mode| 0 / 1|
 | CAMERA_TILE| enable bottom tiles exposure mode (for bright upper camera images - i.e. outside)| 0 / 1|
 | ADIS_IMU| enable ADIS IMU read out if attached| 0 / 1|
-| IMU_ENABLE| enable imus, 0= no imu read, 1= one imu, 2= two imu's| 0-2|
+| IMU_ENABLE| enable imus, 0= no imu read, 1= one imu, 2= two imu's| 0-9|
 | GYRO_RANGE| set gyro range +/- 250/500/1000/2000 dps | 0x00, 0x08, 0x10, 0x18|
 | GYRO_LP| set gyro lowpass | |
 | ACCEL_RANGE| set accelerometer range +/- 2/4/8/16 g | 0x00, 0x08, 0x10, 0x18 |
