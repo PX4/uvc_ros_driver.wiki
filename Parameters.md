@@ -1,4 +1,4 @@
-There is a variety of parameters available to control the multi camera system, please see the table below. The [mavlink parameter](http://qgroundcontrol.org/mavlink/parameter_protocol) protocol is used.
+There is a variety of parameters available to control the multi camera system, please see the table below. The [mavlink parameter](https://mavlink.io/en/protocol/parameter.html) protocol is used.
 
 To set for e.g. parameter _CAMERA_ENABLE_ you can use:
 
