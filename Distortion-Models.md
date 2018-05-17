@@ -1,4 +1,4 @@
-To take the bending effects of lenses, especially those with a high field of view (FOV), most accurately into account, different projection models have been introduced over the years. uvc ros driver supports two of those models: 
+To take the bending effects of lenses, especially those with a high field of view (FOV), most accurately into account, different distortion models have been introduced over the years. uvc ros driver supports two of those models: 
 
 * the **radtan model**
 * the **equidistant projection model**
