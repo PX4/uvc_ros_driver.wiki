@@ -9,7 +9,7 @@ Both models are based on the following intrinsic [parameters](https://github.com
 * principal point <a href="https://www.codecogs.com/eqnedit.php?latex=p_{cx},&space;p_{cy}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?p_{cx},&space;p_{cy}" title="p_{cx}, p_{cy}" /></a>
 * distortion coefficients <a href="https://www.codecogs.com/eqnedit.php?latex=k_{c1},&space;k_{c2},&space;k_{c3},&space;k_{c4}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?k_{c1},&space;k_{c2},&space;k_{c3},&space;k_{c4}" title="k_{c1}, k_{c2}, k_{c3}, k_{c4}" /></a>
 
-The following models will describe a method of deduce the postition of a pixel in the distorted incoming image from the given parameters with respect to the specific model characteristics.
+The following models will describe a method of deduction of a pixel's position in the incoming distorted image from the given parameters with respect to the specific model characteristics.
 
 ## Radtan Model
 The radtan model is primarily targeted towards lenses with a low FOV up to 100° as the model itself treats the incident rays as undistorted and corrects minor distortions with the obtained distortion coefficients both radially (parameters _k<sub>c1</sub>, k<sub>c2</sub>_) and tangentially (parameters _k<sub>c3</sub>, k<sub>c4</sub>_).
