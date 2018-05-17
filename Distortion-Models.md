@@ -1,7 +1,7 @@
 To take the bending effects of lenses, especially those with a high field of view (FOV), most accurately into account, different distortion models have been introduced over the years. uvc ros driver supports two of those models: 
 
 * the **radtan model**
-* the **equidistant projection model**
+* the **equidistant model**
 
 Both models are based on the following intrinsic [parameters](https://github.com/PX4/uvc_ros_driver/wiki/parameters) derived from the [calibration](https://github.com/PX4/uvc_ros_driver/wiki/calibration):
 
