@@ -12,7 +12,7 @@ Both models are based on the following intrinsic [parameters](https://github.com
 The following models will describe a method of deduction of a pixel's position in the incoming distorted image from the given parameters with respect to the specific model characteristics.
 
 ## Radtan Model
-The radtan model is primarily targeted towards lenses with a low FOV up to 100° as the model itself treats the incident rays as undistorted and corrects minor distortions with the obtained distortion coefficients both radially (parameters _k<sub>c1</sub>, k<sub>c2</sub>_) and tangentially (parameters _k<sub>c3</sub>, k<sub>c4</sub>_).
+The radtan model is primarily targeted towards lenses with a low FOV up to 100° as the model itself treats the incident rays as unbent and corrects minor distortions with the obtained distortion coefficients both radially (parameters _k<sub>c1</sub>, k<sub>c2</sub>_) and tangentially (parameters _k<sub>c3</sub>, k<sub>c4</sub>_).
 
 * <a href="https://www.codecogs.com/eqnedit.php?latex=x_{dist,&space;corr}&space;=&space;\left(\frac{x_{sh}}{f_{cx}}&space;\right)\left(\left(&space;1&plus;\rho_{corr}&space;\right)&plus;\Delta&space;x\right)\cdot&space;f&space;&plus;&space;p_{cx}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?x_{dist,&space;corr}&space;=&space;\left(\frac{x_{sh}}{f_{cx}}&space;\left(&space;1&plus;\rho_{corr}&space;\right)&plus;\Delta&space;x\right)\cdot&space;f_{cx}&space;&plus;&space;p_{cx}" title="x_{dist, corr} = \left(\frac{x_{sh}}{f_{cx}} \right)\left(\left( 1+\rho_{corr} \right)+\Delta x\right)\cdot f_{cx} + p_{cx}" /></a>
 
