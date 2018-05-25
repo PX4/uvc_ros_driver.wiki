@@ -68,4 +68,4 @@ To adjust the settings, such as image orientations and different parameters, par
 rosrun rqt_reconfigure rqt_reconfigure
 ```
 
-To save your chosen settings, simply export them as a yaml-file by clicking the save-simbol on top of the list.
+To save your chosen settings, simply export them as a yaml-file by clicking the save-symbol on top of the list.
