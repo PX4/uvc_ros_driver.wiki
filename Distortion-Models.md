@@ -1,4 +1,4 @@
-<img src="https://raw.github.com/wiki/PX4/uvc_ros_driver/images/rectified_image.png" width="376" height="240" /> <img align="right" src="https://raw.github.com/wiki/PX4/uvc_ros_driver/images/distorted_image.png" width="376" height="240" /> 
+<img src="https://raw.github.com/wiki/PX4/uvc_ros_driver/images/rectified_image.png" width="314" height="200" /> <img align="right" src="https://raw.github.com/wiki/PX4/uvc_ros_driver/images/distorted_image.png" width="314" height="200" /> 
 
 To take the bending effects of lenses, especially those with a high field of view (FOV), most accurately into account, different distortion models have been introduced over the years. uvc ros driver supports two of those models: 
 
