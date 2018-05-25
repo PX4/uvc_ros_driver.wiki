@@ -62,7 +62,7 @@ The camera images and IMU messages will be published on the topic `/uvc_camera/c
 
 ## Edit driver parameter
 
-To adjust the settings, such as image orientations and different parameters, param_config.yaml needs to be edited. To change the settings dynamicly, run rqt_reconfigure
+To adjust the settings, such as image orientations and different parameters, param_config.yaml in the launch folder needs to be edited. To change the settings dynamicly, run rqt_reconfigure
 
 ```bash
 rosrun rqt_reconfigure rqt_reconfigure
