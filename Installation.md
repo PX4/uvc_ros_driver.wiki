@@ -59,3 +59,13 @@ roslaunch uvc_ros_driver uvc_ros_driver.launch
 ```
 
 The camera images and IMU messages will be published on the topic `/uvc_camera/cam_x/image_raw` and `/uvc_camera/cam_x/imu`
+
+## Edit driver parameter
+
+To adjust the settings, such as image orientations and different parameters, param_config.yaml needs to be edited. To change the settings dynamicly, run rqt_reconfigure
+
+```bash
+rosrun rqt_reconfigure rqt_reconfigure
+```
+
+To save your chosen settings, simply export them as a yaml-file by clicking the save-simbol on top of the list.
