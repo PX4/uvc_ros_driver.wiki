@@ -34,4 +34,4 @@ Additionally the a correction factor <a href="https://www.codecogs.com/eqnedit.p
 ## Comparison between the models
 As mentioned before, when using the radtan model accurate distortion correction is provided only for low FOVs. The following images demonstrate the limitations of the model.
 
-<img align="left" src="https://raw.github.com/wiki/PX4/uvc_ros_driver/images/comparison_corr_radtan.png" width="251" height="160" /> <img align="middle" src="https://raw.github.com/wiki/PX4/uvc_ros_driver/images/comparison_raw.png" width="251" height="160" /> <img align="right" src="https://raw.github.com/wiki/PX4/uvc_ros_driver/images/comparison_corr_equi.png" width="251" height="160" /> 
+<img align="left" src="https://raw.github.com/wiki/PX4/uvc_ros_driver/images/comparison_corr_radtan.png" width="188" height="120" /> <img align="middle" src="https://raw.github.com/wiki/PX4/uvc_ros_driver/images/comparison_raw.png" width="188" height="120" /> <img align="right" src="https://raw.github.com/wiki/PX4/uvc_ros_driver/images/comparison_corr_equi.png" width="188" height="120" /> 
