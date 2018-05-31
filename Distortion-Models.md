@@ -31,3 +31,7 @@ Additionally the a correction factor <a href="https://www.codecogs.com/eqnedit.p
 
 * <a href="https://www.codecogs.com/eqnedit.php?latex=y_{dist,&space;corr}=(y-p_{cy})\frac{r_{dist}}{r_{undist}}(1&plus;&space;c_{corr})&plus;p_{cy}" target="_blank"><img src="https://latex.codecogs.com/gif.latex?y_{dist,&space;corr}=y_{sh}\frac{r_{dist}}{r_{undist}}(1&plus;&space;\rho_{corr})&plus;p_{cy}" title="y_{dist, corr}=(y-p_{cy})\frac{r_{dist}}{r_{undist}}(1+ c_{corr})+p_{cy}" /></a>
 
+## Comparison between the models
+As mentioned before, when using the radtan model accurate distortion correction is provided only for low FOVs. The following images demonstrate the limitations of the model.
+
+<img align="left" src="https://raw.github.com/wiki/PX4/uvc_ros_driver/images/comparison_corr_radtan.png" width="251" height="160" /> <img align="middle" src="https://raw.github.com/wiki/PX4/uvc_ros_driver/images/comparison_raw.png" width="251" height="160" /> <img align="right" src="https://raw.github.com/wiki/PX4/uvc_ros_driver/images/comparison_corr_equi.png" width="251" height="160" /> 
