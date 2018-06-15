@@ -1,7 +1,7 @@
 # Prerequisites
 Install these three software modules beforehand: ROS indigo, libusb and libuvc.
 
-* [ROS kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu) [ROS indigo](http://wiki.ros.org/indigo/Installation/Ubuntu)
+* [ROS kinetic](http://wiki.ros.org/kinetic/Installation/Ubuntu) / [ROS indigo](http://wiki.ros.org/indigo/Installation/Ubuntu)
 
 * [libusb](http://libusb.info/)
 ```bash
